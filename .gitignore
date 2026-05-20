@@ -1,0 +1,17 @@
+node_modules/
+.svelte-kit/
+.wrangler/
+build/
+dist/
+.env
+.env.*
+!.env.example
+.dev.vars
+.DS_Store
+*.log
+coverage/
+
+# Editor / tool local state
+.claude/settings.local.json
+.vscode/
+.idea/
