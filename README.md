@@ -2,8 +2,6 @@
 
 A web app that reads receipts and invoices via OCR + AI, lets a human review/correct the result, persists everything to Cloudflare D1, and exports to CSV.
 
-Built for the **PT Superbrands International — AI Native Fullstack Developer** technical test (May 2026).
-
 ---
 
 ## Stack & approach
